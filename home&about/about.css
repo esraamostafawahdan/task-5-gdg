@@ -1,0 +1,814 @@
+html{
+    scroll-behavior: smooth;
+}
+
+
+/* Navvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv */
+
+.nav{
+    background-color: transparent;
+    
+    width: 100%;
+    
+}
+.nav .a{
+    width: 50%;
+    /* background-color: tomato; */
+    float: left;
+    padding: 2%;
+          
+     font-weight: 300;
+    font-family:"Roboto", sans-serif ;
+    color:rgb(255, 224, 230) ;
+    font-size: 16px;
+}
+.nav .a a{
+    padding: 0 3%;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.nav .title {
+    width: 40%;
+    /* background-color: blueviolet; */
+    float: left;
+    padding:  2% 2% 2% 4%;
+      font-weight: 800;
+    font-family:"Roboto", sans-serif ;
+    color:rgb(255, 48, 91) ;
+    font-size: 24px;
+    
+}
+.nav a:hover{
+    color:rgb(255, 48, 91) ;
+    
+}
+.clear{
+    clear: both;
+}
+/* Homeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee */
+.containar{
+    background-image: url(../images/hero\ img.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    position: relative;
+    
+}
+.home{
+    background-color: rgba(0, 0, 0, 0.8);
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+}
+body{
+    margin: 0;
+}
+.text h3{
+    font-family: "Source Sans 3", sans-serif;
+    font-size:24px ;
+    font-weight:600 ;
+    color:rgb(255, 255, 255);
+     margin: 0 auto ;
+
+}
+.text h1{
+    font-family: "Source Sans 3", sans-serif;
+    font-size:70px ;
+    font-weight:700;
+    color:#ff305b;
+    margin: 0 auto;
+}
+.text h4{
+    font-family: "Source Sans 3", sans-serif;
+    font-size:26px ;
+    font-weight:300;
+    color:#fff;
+    margin: 0 auto;
+}
+.text{
+    text-align: center;
+    
+    vertical-align: middle;
+    position: absolute;
+    top: 50%;
+    
+    left: 50%;
+     transform: translate(-50% ,-50%);
+}
+
+/* Abouttttttttttttttttttttttttttttttttttttttttttttt */
+
+
+.about{
+    /* background-color: black; */
+    width: 80%;
+    margin: 5% auto;
+    overflow: hidden;
+}
+.sec2{
+   
+    width: 45%;
+    /* background-color: hsl(180, 100%, 25%); */
+    float: left;
+    margin: 0 10%;
+    
+}
+.sec1{
+    width: 35%;
+    /* background-color: rgb(157, 22, 121); */
+    float: left;
+    position: relative;
+   
+    
+}
+.border{
+    /* background-color: blue; */
+    width: 100%;
+    height: 500px;
+    border-radius: 5px;
+    border: 10px #555555 solid;
+    margin: 0 14%;
+     
+}
+.img{
+    width:100% ;
+    position: absolute;
+    left: 22%;
+    top: 7%;
+    border-radius: 5px;
+
+}
+.img img{
+    width: 100%;
+}
+.icons{
+    background-color: rgba(0, 0, 0, 0.57);
+    width: 100%;
+    height: 600px;
+     position: absolute;
+    left: 22%;
+    top: 7%;
+    text-align: center;
+    border-radius: 5px;
+    transform: translateY(120%);
+    transition: transform 1s ,opacity 1s;
+    opacity: 0;
+    
+ 
+}
+.icons i{
+    padding: 50% 10px;
+  
+    color: #fff;
+    transition: color 0.5s;
+
+}
+.sec1:hover .icons{
+    transform:translateY(0) ;
+    opacity: 1;
+}
+i:hover {
+    color: #ff305b;
+}
+.clear{
+    clear: both;
+}
+.part2 p {
+    display: inline-block;
+    
+    padding: 5px 10px;
+    margin: 5px;
+    min-width: 190px;
+    
+}
+hr{
+    border-style: dashed;
+    border-color: #555555;
+}
+.part1 h3{
+     font-family: "Source Code Pro", monospace;
+    font-weight:600 ;
+    font-size:34pX ;
+    color:rgb(51, 51, 51) ;
+   
+}
+.part1,.part2 p{
+    font-weight: 400;
+    font-family:"Roboto", sans-serif ;
+    color:rgb(85, 85, 85) ;
+    font-size: 16px;
+}
+.part2 span{
+    font-weight: 500;
+    font-family:"Roboto", sans-serif ;
+    color: rgb(51, 51, 51);
+    font-size: 16px;
+}
+button{
+    padding: 10px 20px;
+    color: #ffffff;
+    background-color: #ff305b;
+    border-radius: 4px;
+    border-color: #ff305b;
+    border: 1px solid transparent;
+   /* margin: 0 5px; */
+   margin: 5px;
+}
+button:hover{
+    background-color: red;
+    
+    
+}
+.part1{
+    padding: 5px;
+}
+.part2{
+    padding: 10px 5px 5px ;
+}
+.part2 a{
+         font-weight: 400;
+    font-family:"Roboto", sans-serif ;
+    color:#7e7e7e ;
+    font-size: 16px;
+    text-decoration: none;
+}
+#spatcial{
+    color: #ffffff;
+}
+.part2 p{
+    padding: 5px 3%  ;
+    margin: 0 3%;
+}
+
+/* .part1 h3::after {
+    background: #ff305b none repeat scroll 0 0;
+    content: "";
+    height: 2px;
+    position: absolute;
+    top: 50%;
+    left:100% ;
+    transform: translateY(-50%);
+    width: 40px;
+    margin-left: 10px;
+} */
+ /* Servicsssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss */
+ 
+
+.item{
+    
+    text-align: center;
+    width: 21%;
+    padding: 40px 15px;
+    /* background-color: teal; */
+    float: left;
+    transition: background-color;
+    
+}
+.item p{
+    font-weight: 400;
+    font-family:"Roboto", sans-serif ;
+    color:rgb(85, 85, 85) ;
+    font-size: 16px;
+}
+.item h3{
+    font-family: "Source Code Pro", monospace;
+    font-weight:600 ;
+    font-size:24pX ;
+    color:rgb(51, 51, 51) ;
+    
+}
+.item i{
+    color: rgb(255, 48, 91);
+    font-size: 30px;
+    transition: tranform 1s;
+
+}
+.item:hover i{
+    transform: scale(1.7);
+}
+.item:hover {
+    
+    
+    background-color: #fff;
+}
+.clear{
+    clear: both;
+}
+.text1{
+    /* background-color: red; */
+    text-align: center;
+    position: relative;
+
+}
+
+
+h2::after{
+    content: "";
+    background-color: rgb(255, 48, 91);
+    width: 70px;
+    height: 2px;
+    position: absolute;
+    left: 50%;
+    bottom: -5px;
+    transform: translateX(-50%);
+    
+}
+.psodo3{
+       content: "";
+    background-color: rgb(255, 48, 91);
+    width: 100px;
+    height: 2px;
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    transform: translateX(-50%)
+   
+
+}
+h2::before{
+      content: "";
+    background-color:rgb(255, 48, 91);
+    width: 70px;
+    height: 2px;
+    position: absolute;
+    left: 50%;
+    bottom: -15px;
+    transform: translateX(-50%);
+
+}
+.text1 h2{
+    font-family: "Source Code Pro", monospace;
+      font-weight:800 ;
+    font-size:40pX ;
+    color:rgb(51, 51, 51) ;
+    margin: 0 0 2%;
+
+
+}
+.selection{
+    
+    padding: 0 5%;
+    margin: 0 auto;
+ 
+    
+    
+}
+.services{
+    background-color: #f1f1f1;
+    padding:54px 54px;
+    /* margin: 0 auto; */
+    text-align: center;
+    
+}
+
+/* portifoliooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo */
+
+.item1 img{
+    width: 100%;
+}
+.item1{
+    width: 27%;
+    /* background-color: red; */
+    float: left;
+    padding: 15px 15px;
+    
+}
+.items{
+    margin: 0 13%;
+    /* background-color: teal; */
+    /* text-align: center; */
+    padding-left:  5%;
+}
+.clear-fix{
+    clear: both;
+}
+.links {
+    text-align: center;
+    
+}
+a{
+    padding: 10px 10px;
+}
+
+h2{
+    font-family: "Source Sans 3", sans-serif;
+      font-size:40px ;
+    font-weight: 800;
+    color: rgb(51, 51, 51);
+    text-align: center;
+    margin: 0 0 2%;
+}
+
+
+
+h2::after{
+    content: "";
+    background-color: rgb(255, 48, 91);
+    width: 70px;
+    height: 2px;
+    position: absolute;
+    left: 50%;
+    bottom: -5px;
+    transform: translateX(-50%);
+    
+}
+.psodo3{
+       content: "";
+    background-color: rgb(255, 48, 91);
+    width: 100px;
+    height: 2px;
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    transform: translateX(-50%)
+   
+
+}
+h2::before{
+      content: "";
+    background-color:rgb(255, 48, 91);
+    width: 70px;
+    height: 2px;
+    position: absolute;
+    left: 50%;
+    bottom: -15px;
+    transform: translateX(-50%);
+
+}
+.title{
+    position: relative;
+}
+a{
+        font-weight: 400;
+    font-family:"Roboto", sans-serif ;
+    color:rgb(51, 51, 51) ;
+    font-size: 16px;
+    text-decoration: none;
+
+}
+.port{
+    padding: 54px;
+}
+.links a:hover{
+    color: rgb(255, 48, 91);
+
+}
+/* feedbackkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk */
+.parent{
+    width: 50%;
+    
+    background-color: #f1f1f1;
+    margin: 3% auto;
+    
+}
+.child1{
+    width: 17%;
+    /* background-color: teal; */
+    text-align: center;
+    
+    float: left;
+    position: relative;
+}
+.child2{
+    width: 70%;
+    /* background-color: black; */
+    padding: 2% 0;
+    float: left;
+    position: relative;
+}
+.clear{
+    clear: both;
+}
+.child1 img{
+    width: 100px;
+    border-radius: 50%;
+}
+.border1{
+   width: 0;
+    height: 0;
+    border-top: 0 solid transparent;
+    border-left: 150px solid #ff305b;
+    border-bottom: 150px solid transparent;
+}
+.child1 img{
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    /* transform: translateX(-50%); */
+    z-index: 1;
+    
+
+}
+.child2 h3{
+    margin: 0;
+   
+}
+ h2::after{
+    content: "";
+    background-color: rgb(255, 48, 91);
+    width: 100px;
+    height: 2px;
+    position: absolute;
+    left: 50%;
+    bottom: -5px;
+    transform: translateX(-50%);
+    
+}
+.psodo3{
+    content: "";
+    background-color: rgb(255, 48, 91);
+    width: 150px;
+    height: 2px;
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    transform: translateX(-50%)
+   
+
+}
+h2::before{
+      content: "";
+    background-color:rgb(255, 48, 91);
+    width: 100px;
+    height: 2px;
+    position: absolute;
+    left: 50%;
+    bottom: -15px;
+    transform: translateX(-50%);
+
+}
+.text2 h2{
+    text-align: center;
+     position: relative;
+    font-family: "Source Code Pro", monospace;
+    font-size:40px ;
+    font-weight: 800;
+    color: rgb(51, 51, 51);
+    margin: 0;
+    padding: 54px 0 0 0;
+}
+.child2 p{
+    
+     font-weight: 400;
+    font-family:"Roboto", sans-serif ;
+    color:rgb(85, 85, 85) ;
+    font-size: 16px;
+ 
+}
+.child2 i{
+     
+    color: rgb(241, 195, 13);
+ 
+}
+.child1 h3{
+     font-family: "Source Code Pro", monospace;
+      font-size:40px ;
+    font-weight: 800;
+    color: rgb(51, 51, 51);
+}
+.child2 a i,.child2 a{
+    color: #777777;
+    font-size: 16px;
+    padding: 10px 0 0 0;
+    text-decoration: none;
+}
+.contain{
+    padding: 54px 0;
+}
+.text2{
+    position: relative;
+}
+/* bloggggggggggggggggggggggggggggggggggggggggggggg */
+
+
+.item2 img{
+    width: 100%;
+    display: block;
+}
+.item2{
+    width: 27%;
+    background-color: #ffffff;
+    float: left;
+    margin:  0 1% ;
+    border: 2px solid transparent;
+    
+    
+   
+}
+
+.caption{
+    padding: 5%;
+
+}
+.item2 .caption span{
+    display: block;
+      font-weight: 400;
+    font-family:"Roboto", sans-serif ;
+    color:rgb(85, 85, 85) ;
+    font-size: 16px;
+}
+.item2 .caption p{
+    display: block;
+      font-weight: 400;
+    font-family:"Roboto", sans-serif ;
+    color:rgb(85, 85, 85) ;
+    font-size: 16px;
+}
+
+.item2 .caption .testt{
+     font-family: "Source Code Pro", monospace;
+      font-size:24px ;
+    font-weight: 600;
+    color: black;
+    text-decoration: none;
+}
+.caption .testt:hover{
+    color: rgb(255, 48, 91);
+}
+.caption a:hover{
+    color: rgb(255, 48, 91);
+}
+.caption a{
+ text-decoration: none;
+}
+.clear{
+    clear: both;
+}
+.item2 iframe{
+    aspect-ratio: 16 / 9;
+}
+.items1{
+    margin: 3% auto;
+    /* background-color: blue; */
+    width: 90%;
+    display: block;
+   
+    
+}
+.contain2{
+margin: 5%;
+padding: 1% ;
+background-color:#f1f1f1 ;
+}
+.text3{
+    text-align: center;
+    position: relative;
+
+}
+h2::after{
+    content: "";
+    background-color: rgb(255, 48, 91);
+    width: 100px;
+    height: 2px;
+    position: absolute;
+    left: 50%;
+    bottom: -5px;
+    transform: translateX(-50%);
+    
+}
+.psodo3{
+    content: "";
+    background-color: rgb(255, 48, 91);
+    width: 150px;
+    height: 2px;
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    transform: translateX(-50%)
+   
+
+}
+h2::before{
+      content: "";
+    background-color:rgb(255, 48, 91);
+    width: 100px;
+    height: 2px;
+    position: absolute;
+    left: 50%;
+    bottom: -15px;
+    transform: translateX(-50%);
+
+}
+h2{
+    margin: 0;
+    font-family: "Source Code Pro", monospace;
+    font-size:40px ;
+    font-weight: 800;
+    color: rgb(51, 51, 51);
+    text-align: center;
+    margin: 0 0 2%;
+
+}
+/* contacttttttttttttttttttttttttttttttttttttttttttttttttttttttt */
+.contact{
+    /* padding: 100px 0; */
+    margin: 5%;
+}
+
+.class form{
+    width: 60%;
+    margin: 0 auto;
+    /* background-color: red; */
+}
+.class form input{
+    width: 44%;
+    float: left;
+     padding: 5px;
+     margin: 3% 1% 1%;
+     border-radius: 4px;
+     border: 2px solid #ccc;
+}
+.clear{
+    clear: both;
+}
+.class form .spacial2 ,.class form .spacial3{
+    width: 90%;
+     margin: 1%;
+     border-radius: 4px;
+     border: 2px solid #ccc;
+}
+.class form button{
+    padding: 15px 20px;
+    color: #ffffff;
+    background-color: #ff305b;
+    border-radius: 4px;
+    border-color: #ff305b;
+    border: 1px solid transparent;
+    margin: 3% 1%;
+    
+}
+.txt10 h2{
+    text-align: center;
+    margin: 0 0 1% ;
+    position: relative;
+    font-family: "Source Code Pro", monospace;
+    font-size:40px ;
+    font-weight: 800;
+    color: rgb(51, 51, 51);
+
+}
+.txt10{
+    position: relative;
+}
+h2::after{
+    content: "";
+    background-color: rgb(255, 48, 91);
+    width: 100px;
+    height: 2px;
+    position: absolute;
+    left: 50%;
+    bottom: -5px;
+    transform: translateX(-50%);
+    
+}
+.psodo3{
+       content: "";
+    background-color: rgb(255, 48, 91);
+    width: 200px;
+    height: 2px;
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    transform: translateX(-50%)
+   
+
+}
+h2::before{
+      content: "";
+    background-color:rgb(255, 48, 91);
+    width: 100px;
+    height: 2px;
+    position: absolute;
+    left: 50%;
+    bottom: -15px;
+    transform: translateX(-50%);
+
+}
+/* foooterrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr */
+.footer{
+     background-color: #333333;
+     width: 100%;
+     height: 160px;
+     text-align: center;
+     padding: 50px 0;
+    
+     
+}
+.footer p span{
+    color: #ff305b;
+}
+.footer p{
+    color: #ffffff;
+
+}
+.footer i{
+    color: #ffffff;
+    padding: 0 10px;
+}
+i:hover {
+    color: #ff305b;
+}
